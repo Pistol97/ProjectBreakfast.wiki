@@ -1,7 +1,7 @@
 # Team Breakfast's First Project with UE4  
 [Our Project's **Trello**](https://trello.com/b/ToOxq9K4/2020-team-breakfast)
 ## Seunghoon Wiki
-[**1. Player Animation**]() - *November 11st, 2020 ~ *
+[**1. Add Zinx Animation and Process Input**]() - *November 11st, 2020 ~ *
 
 ## Seonggeon Wiki
 [**1. Temporal Link**]()
