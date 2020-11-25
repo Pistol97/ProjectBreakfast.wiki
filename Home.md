@@ -1,1 +1,3 @@
-# 호서대학교 2020-2학기 고급게임엔진프로그래밍 Term-Project 저장소입니다.
+# Team Breakfast's First Project with UE4
+## Seunghoon Wiki
+[**1. Character Animation**]() - *November 11st, 2020*
