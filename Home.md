@@ -7,4 +7,6 @@
 [**1. Temporal Link**]()
 
 ## Garden Wiki
-[**1. Temporal Link**]()
+[**1. AI_Chasing_1**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Chasing_1) - *November 25th, 2020 ~ *  
+[**2. AI_Chasing_2,3**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Chasing_2,3)  - *November 29th, 2020 ~ *   
+[**3. AI_Patrolling_1**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Patrolling_1) - *November 30th, 2020 ~ *
