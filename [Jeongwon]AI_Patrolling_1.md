@@ -36,8 +36,6 @@ patrol points 인덱스를 증가/감소 시키는 [**IncrementPathIndex**](http
 
 ``` 
 
-[**[Jeongwon]AI_Patrolling_1**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Patrolling_1)
-
 
 
 
