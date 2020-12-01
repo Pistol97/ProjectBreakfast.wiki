@@ -4,7 +4,10 @@
 [**1. Anim / Input**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BSeunghoon%5D-Add-Zinx-Animation-and-Process-Input)  
 
 *** 
-> **Kim Wiki**   
+> **Kim Wiki**
+
+[**Chase & Attack**](https://github.com/Pistol97/ProjectBreakfast/wiki/Boss-Character-Develop-Note(December.01.2020))   
+
 ***
 > **Hong Wiki**   
 [**1. AI_Chasing_1**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Chasing_1)  
