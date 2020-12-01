@@ -3,8 +3,8 @@
 ## Seunghoon Wiki
 [**1. Add Zinx Animation and Process Input**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BSeunghoon%5D-Add-Zinx-Animation-and-Process-Input) - *November 25th, 2020 ~ *
 
-## Boss Progress
-[**1. Temporal Link**]()
+## Pistol Wiki
+[**December.01.2020**](https://github.com/Pistol97/ProjectBreakfast/wiki/Boss-Character-Develop-Note(December.01.2020))
 
 ## Garden Wiki
 [**1. AI_Chasing_1**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BJeongwon%5DAI_Chasing_1) - *November 25th, 2020 ~ *  
