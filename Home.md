@@ -3,7 +3,7 @@
 ## Seunghoon Wiki
 [**1. Add Zinx Animation and Process Input**](https://github.com/Pistol97/ProjectBreakfast/wiki/%5BSeunghoon%5D-Add-Zinx-Animation-and-Process-Input) - *November 25th, 2020 ~ *
 
-## Seonggeon Wiki
+## Boss Progress
 [**1. Temporal Link**]()
 
 ## Garden Wiki
