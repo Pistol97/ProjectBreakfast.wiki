@@ -6,6 +6,7 @@
 *** 
 > **Kim Wiki**
 
+[**December.05.2020**](https://github.com/Pistol97/ProjectBreakfast/wiki/Boss-Character-Develop-Note(December.05.2020))   
 [**December.01.2020**](https://github.com/Pistol97/ProjectBreakfast/wiki/Boss-Character-Develop-Note(December.01.2020))   
 
 ***
